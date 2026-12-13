@@ -13,12 +13,16 @@ include(${SYS_DIR}/cmake/arm-none-eabi.cmake)
 # (that may fail for an embedded target)
 set(CMAKE_TRY_COMPILE_TARGET_TYPE "STATIC_LIBRARY")
 
+#génère build/compile_commands.json (utilisé par IntelliSense)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 #project name
 project(lab6)
 
 #application sources
 set(SRCS
 	${CMAKE_SOURCE_DIR}/main.cpp
+	${CMAKE_SOURCE_DIR}/driverSPI.cpp
 )
 
 option(WITH_TFT "add compilation rules for the TFT support" ON)

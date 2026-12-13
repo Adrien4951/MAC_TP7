@@ -1,0 +1,6 @@
+{
+    // IntelliSense lit les vrais flags de compilation (includes, -DSTM32F303x8...)
+    // générés par CMake, au lieu de deviner les chemins.
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+    "C_Cpp.default.compilerPath": "C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/arm-none-eabi-g++.exe"
+}
